@@ -1,5 +1,21 @@
 .customization {
-    color: black;
-    width: 100px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    background-color: #222;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.customization li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.customization li a:hover {
+    color: #00bfff;
 }
     
