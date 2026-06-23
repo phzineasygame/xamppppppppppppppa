@@ -1,15 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>seja bem vindo ao index</h1>
-    <ul class="customization">
-        <li><a href="/sobre">sobre</a></li>
-        <li><a href="/conteudo">conteúdo</a></li>    
+{% extends "layout.html" %}
+
+{% block main %}
+    <h1>Olá, {{ aluno['nome'] }}</h1>
+    <h2>Turma: {{ aluno['turma'] }}</h2>
+
+    <ul>
+        {% for professor in professores %}
+            <li> {{ professor['nome'] }} - {{ professor['materia'] }}</li>
+            {% endfor %}
     </ul>
-</body>
-</html>
+                            
+{% endblock %}

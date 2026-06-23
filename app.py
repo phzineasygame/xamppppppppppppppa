@@ -4,15 +4,24 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    aluno = {
+        "nome": "Phantom Ayakashi",
+        "turma": "2° Ensino Médio Técnico"
 
-@app.route("/sobre")
-def sobre():
-    return render_template("sobre.html")
+    }
+    professores = [
+        {
+            "nome": "Felipe Ishara",
+            "materia": "Web II"
+        },
+        {
+            "nome": "Mano Garbas",
+            "materia": "Python"
+        }
+    ]
+    return render_template("index.html", title="home", aluno=aluno, professores=professores)
 
-@app.route("/conteudo")
-def conteudo():
-    return render_template("conteudo.html")
+@app.route("/boletim")
+def boletim():
+    return render_template("boletim.html", title="boletim")
 
-if __name__ == "__main__":
-    app.run(debug=True)
