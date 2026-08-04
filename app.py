@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route("/")
 def index():
     aluno = {
-        "nome": "Phantom Ayakashi",
+        "nome": "Fumaça",
         "turma": "2° Ensino Médio Técnico"
 
     }
@@ -25,3 +25,6 @@ def index():
 def boletim():
     return render_template("boletim.html", title="boletim")
 
+@app.route("/sobre")
+def sobre():
+    return render_template("sobre.html", title="sobre mim")

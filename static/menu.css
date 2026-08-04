@@ -20,4 +20,31 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
-    
+
+
+.sobre{
+    font-size: 30px;
+}
+
+.Jogos{
+    text-align: center;
+    padding: 200px;
+    font-size: 40px;
+    border: solid 10px black;
+}
+
+.rl{
+    max-width: 500px;
+}
+.Series{
+    text-align: center;
+    padding: 200px;
+    font-size: 40px;
+    border: solid 10px black;
+}
+.smallville{
+    max-width: 500px;
+}
+.spy{
+    max-width: 500px;
+}
