@@ -48,3 +48,16 @@ nav a:hover {
 .spy{
     max-width: 500px;
 }
+
+.animes{
+    text-align: center;
+    padding: 200px;
+    font-size: 40px;
+    border: solid 10px black;
+}
+.bleach{
+    max-width: 500px;
+}
+.leveling{
+    max-width: 500px;
+}
